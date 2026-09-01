@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lily Diehl | Business Analytics Portfolio</title>
+<style>
+:root { --ink: #1f1a17; --paper: #fdfbf7; --accent: #c3142d; --tan: #e8e0d2; --muted: #6b6156; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink);
+  font: 17px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+header { border-bottom: 3px solid var(--accent); padding-bottom: 1.5rem; }
+h1 { font-size: 2.2rem; margin: 0; line-height: 1.2; }
+.lede { font-size: 1.25rem; color: var(--muted); margin: 0.25rem 0 0; }
+h2 { font-size: 1.35rem; margin: 2.2rem 0 0.6rem; border-bottom: 1px solid var(--tan); padding-bottom: 0.3rem; }
+h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
+.hero { display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap; }
+.hero img { width: 9rem; height: 9rem; border-radius: 50%; object-fit: cover; border: 3px solid var(--accent); }
+.figure { margin: 1rem 0; } .figure img { max-width: 100%; height: auto; border: 1px solid var(--tan); }
+.meta { color: var(--muted); font-size: 0.95rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0; list-style: none; }
+.chips li { background: var(--tan); border-radius: 999px; padding: 0.15rem 0.7rem; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+<header class="hero">
+<img src="assets/photo.jpg" alt="Photo of Lily Diehl">
+<div>
+<h1>Lily Diehl | Business Analytics Portfolio</h1>
+<p class="lede">Business analytics and finance student with coursework in statistics, databases, and portfolio analysis.</p>
+</div>
+<p class="meta"><a href="mailto:diehllm@miamioh.edu">diehllm@miamioh.edu</a> &middot; <a href="https://github.com/lilydiehl">GitHub</a> &middot; <a href="https://www.linkedin.com/in/lily-diehl/">LinkedIn</a></p>
+</header>
+<section>
+<h2>About</h2>
+<p> I am pursuing a career and wealth management upon my May 2027 graduation. I am developing the skills necessary to thrive in this industry, building experience in many areas to diversify and expand my capabilities. </p>
+</section>
+<section>
+<h2>Skills</h2>
+<h3>Analytics</h3>
+<ul class="chips">
+<li>Business analytics</li>
+<li>Business statistics</li>
+<li>Applied regression analysis</li>
+</ul>
+<h3>Data Systems</h3>
+<ul class="chips">
+<li>Database systems</li>
+<li>Data warehousing</li>
+</ul>
+</ul>
+</section>
+<section>
+<h2>Projects</h2>
+<article>
+<h3>FIN 401 Report</h3>
+<p>This submitted work sample is a PDF titled “FIN 401 Report.” My team of five built a $1M, 20-stock portfolio using CAPM and mean-variance optimization, outperforming its risk-adjusted benchmark by 1.66% alpha. </p>
+<p class="meta">
+<a href="https://github.com/lilydiehl/portfolio/tree/main/projects/project-1" rel="noopener">Files</a>
+</p>
+</article>
+<article>
+<h3>ISA 345 Final Project</h3>
+<p>This submitted work sample is a PDF titled “ISA 345 FINAL PROJECT.” Designed a 12-table, 3NF-normalized Oracle database for an NHL stats app, with SQL views, a stored procedure, and an auto-updating trigger.</p>
+<ul class="chips">
+<li>Database systems</li>
+<li>Data warehousing</li>
+</ul>
+<p class="meta">
+<a href="https://github.com/lilydiehl/portfolio/tree/main/projects/project-2" rel="noopener">Files</a>
+</p>
+</article>
+</section>
+<section>
+<h2>Coursework</h2>
+<ul>
+<li>
+<strong>ISA 125 - Introduction to Business Statistics</strong>
+<li>
+<strong>ISA 225 - Principles of Business Analytics</strong>
+<li>
+<strong>ISA 235 - Information Technology and the Intelligent Enterprise</strong>
+<li>
+<strong>ISA 345 - Database Systems and Data Warehousing</strong>
+<li>
+<strong>ISA 391 - Applied Regression Analysis in Business</strong>
+</ul>
+</section>
+</main>
+</body>
+</html>
