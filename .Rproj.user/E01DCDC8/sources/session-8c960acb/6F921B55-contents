@@ -38,6 +38,11 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 <p> I am pursuing a career and wealth management upon my May 2027 graduation. I am developing the skills necessary to thrive in this industry, building experience in many areas to diversify and expand my capabilities. </p>
 </section>
 <section>
+<h2>Education</h2>
+<h3>Miami University</h3>
+<p>2023 - 2027 </p>
+</section>
+<section>
 <h2>Skills</h2>
 <h3>Analytics</h3>
 <ul class="chips">
